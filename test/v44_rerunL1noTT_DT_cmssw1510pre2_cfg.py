@@ -33,7 +33,7 @@ process.maxEvents = cms.untracked.PSet(
 # Input source
 process.source = cms.Source("PoolSource",
     dropDescendantsOfDroppedBranches = cms.untracked.bool(False),
-    fileNames = cms.untracked.vstring('/store/mc/Phase2Spring24DIGIRECOMiniAOD/DYToLL_M-50_TuneCP5_14TeV-pythia8/GEN-SIM-DIGI-RAW-MINIAOD/PU200_Trk1GeV_140X_mcRun4_realistic_v4-v1/2810000/0027a144-58e8-4e80-a3a2-7ea8f5de45dd.root'),
+    fileNames = cms.untracked.vstring('/store/mc/Phase2Spring24DIGIRECOMiniAOD/DisplacedMuons_Pt-30To100_Dxy-0To3000-gun/GEN-SIM-DIGI-RAW-MINIAOD/noPU_Trk1GeV_140X_mcRun4_realistic_v4-v1/1310000/fc6298f6-a19f-41eb-8e7b-e17554fbac6f.root'),
     inputCommands = cms.untracked.vstring(
         'keep *',
         'drop l1tPFJets_*_*_*',
